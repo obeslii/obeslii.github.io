@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kasa: Şifre Yöneticisi — Gizlilik Politikası</title>
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #eef1f2; color: #171e20;
+  font-family: Georgia, "Times New Roman", serif; line-height: 1.6; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+h1 { font-size: 34px; line-height: 1.2; margin: 0 0 6px; }
+h2 { font-size: 22px; margin: 36px 0 10px; }
+.sub { color: #5b6567; margin: 0 0 28px; }
+.box { background: #e1e6e7; border-left: 4px solid #14666c;
+  padding: 16px 20px; margin: 24px 0; }
+ul { padding-left: 22px; }
+li { margin: 8px 0; }
+a { color: #14666c; }
+footer { margin-top: 48px; border-top: 1px solid #b4bcbd;
+  padding-top: 16px; color: #5b6567; font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Kasa: Şifre Yöneticisi</h1>
+<p class="sub">Gizlilik Politikası · Son güncelleme: 13 Eylül 2026</p>
+
+<div class="box">
+<strong>Özet:</strong> Kasa hiçbir veri toplamaz, saklamaz veya paylaşmaz.
+Uygulama internete hiç bağlanmaz. Tüm kayıtlarınız yalnızca kendi
+telefonunuzda, şifrelenmiş olarak durur.
+</div>
+
+<h2>Toplanan veriler</h2>
+<p>Hiçbiri. Kasa; ad, e-posta, konum, kişi listesi, cihaz kimliği, kullanım
+istatistiği veya başka herhangi bir bilgi toplamaz. Geliştirici olarak
+kayıtlarınıza, şifrelerinize veya notlarınıza erişimimiz yoktur.</p>
+
+<h2>Verileriniz nerede saklanır</h2>
+<ul>
+<li>Tüm kayıtlar telefonunuzun kendi belleğinde, tek bir şifrelenmiş dosyada tutulur.</li>
+<li>Şifreleme AES-256-GCM ile yapılır; anahtar, belirlediğiniz PIN'den
+Argon2id ile türetilir ve cihaz dışına asla çıkmaz.</li>
+<li>Parmak izi / Face ID ile açmayı seçerseniz anahtar, işletim sisteminin
+güvenli deposunda (Android Keystore / iOS Keychain) yalnızca bu cihazda
+geçerli olacak şekilde saklanır.</li>
+<li>Kayıtlar bulut yedeklemesine dahil edilmez; otomatik yedekleme kapalıdır.</li>
+</ul>
+
+<h2>İnternet ve izinler</h2>
+<p>Uygulama hiçbir ağ bağlantısı kurmaz. Android sürümü INTERNET izni dahil
+hiçbir izin istemez; yalnızca siz açarsanız biyometrik doğrulama izni
+kullanılır. Bu durum her sürümde otomatik olarak denetlenir.</p>
+
+<h2>Reklam ve analiz</h2>
+<p>Reklam, analiz aracı, çökme raporlama veya herhangi bir üçüncü taraf
+yazılım geliştirme kiti bulunmaz. Uygulama içi satın alma veya abonelik yoktur.
+Kasa tamamen ücretsizdir.</p>
+
+<h2>Verinin cihazdan çıktığı tek durum</h2>
+<p>Ayarlar &gt; “Kayıtları dosyaya aktar” adımını kendiniz başlatırsanız,
+seçtiğiniz konuma bir yedek dosyası yazılır. Önerilen biçim, belirlediğiniz
+ayrı bir parolayla şifrelenmiş <code>.kasa</code> dosyasıdır. Düz metin (.csv)
+biçimini seçerseniz şifreler okunabilir halde yazılır; bu dosyanın güvenliği
+size aittir. Kasa bu dosyanın kopyasını saklamaz.</p>
+
+<h2>Çocukların gizliliği</h2>
+<p>Uygulama çocuklara yönelik değildir ve çocuklardan bilerek veri toplamaz —
+zaten hiç kimseden veri toplamaz.</p>
+
+<h2>Veri silme</h2>
+<p>Ayarlar &gt; “Tüm kayıtları sil” ile verilerinizi kalıcı olarak
+silebilirsiniz. Uygulamayı kaldırmanız da cihazdaki tüm kayıtları siler.
+Sunucuda tutulan bir kopya olmadığı için başvurmanız gereken başka bir adım
+yoktur.</p>
+
+<h2>Değişiklikler</h2>
+<p>Bu politika değişirse güncel sürümü bu sayfada yayımlanır ve “son
+güncelleme” tarihi yenilenir.</p>
+
+<h2>İletişim</h2>
+<p>Sorularınız için: <a href="mailto:mob.app.dev.61@gmail.com">mob.app.dev.61@gmail.com</a></p>
+
+<footer>
+<strong>English summary:</strong> Kasa collects no data whatsoever. The app has
+no internet access and requests no permissions. All entries are stored only on
+your own device in a single AES-256-GCM encrypted file, with the key derived
+from your PIN via Argon2id. There are no ads, no analytics and no third-party
+SDKs. Data leaves the device only through an export you start yourself.
+Contact: mob.app.dev.61@gmail.com
+</footer>
+</main>
+</body>
+</html>
